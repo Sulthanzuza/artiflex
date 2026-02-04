@@ -70,22 +70,23 @@ const Hero = () => {
         </div>
 
         {/* LASER FLOW (DESKTOP ONLY) */}
-        <div className="absolute inset-0 z-0 hidden sm:block">
+        {/* LASER FLOW (RESPONSIVE) */}
+        <div className="absolute inset-0 z-0 laserflow-container block sm:block">
           <LaserFlow
             horizontalBeamOffset={0.25}
             verticalBeamOffset={-0.5}
             color="#566feb"
             horizontalSizing={0.6}
-            verticalSizing={1.9}
+            verticalSizing={3}
             wispDensity={1}
             wispSpeed={15}
-            wispIntensity={5}
-            flowSpeed={0.35}
+            wispIntensity={25}
+            flowSpeed={0.25}
             flowStrength={0.25}
             fogIntensity={0.45}
-            fogScale={0.35}
+            fogScale={0.45}
             fogFallSpeed={0.6}
-            decay={1.1}
+            decay={2.1}
             falloffStart={1}
           />
         </div>
